@@ -1,0 +1,13 @@
+[book]
+title = "java25로 시작하는 스프링부트4"
+authors = ["코딩하는오후"]
+language = "ko"
+
+[output.html]
+default-theme="light"
+no-section-label=false
+git-repository-url = "https://github.com/ohhoonim/book-springboo4-starting-with-java25.git"
+
+[output.html.fold]
+enable = true
+level = 1 
